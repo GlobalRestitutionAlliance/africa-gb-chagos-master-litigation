@@ -1,0 +1,13 @@
+# Agent registry — ACTIVE_SCAFFOLD entries only. Nothing is 'deployed';
+# each lane awaits Phase F/G source work and Phase H counsel gating.
+campaign: africa-gb-chagos-master-litigation
+generated_at: 2026-12-28T19:52:15Z
+agents:
+  - id: "agent-icj-advisory-compliance-tracker"
+    scope: "Track compliance with ICJ Advisory Opinion of 25 Feb 2019 (Case No. 169): UNGA plenary/Committee (C-24/G4/4) dynamics, UNSC referral attempts, UK-Mauritius arrangement developments, BIOT ordinance changes."
+    source_families: ["ICJ", "UN digital library", "UK FCO statements", "Mauritian government"]
+    status: ACTIVE_SCAFFOLD
+  - id: "agent-biot-archives-digger"
+    scope: "UK National Archives holdings: FCO 141 (Migrated Archives, BIOT/Mauritius), FCO 4 (BIOT gazettes 1965-1990), FCO 14/158, OD 26/283 (resettlement 1970-72, off-site), FCO 32/724 (oil exploration); 2012 release tranche; Kew access protocols."
+    source_families: ["UK NA Discovery catalogue", "Kew reading room", "gov.uk release notes"]
+    status: ACTIVE_SCAFFOLD

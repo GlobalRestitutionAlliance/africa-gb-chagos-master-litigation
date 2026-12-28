@@ -1,0 +1,12 @@
+{
+ "source_id": "CHG-SRC-006",
+ "url": "https://www.gov.uk/government/news/first-batch-of-colonial-administration-files-now-available-at-the-national-archives",
+ "final_url": "https://www.gov.uk/government/news/first-batch-of-colonial-administration-files-now-available-at-the-national-archives",
+ "status": 200,
+ "content_type": "text/html; charset=utf-8",
+ "bytes": 66992,
+ "sha256": "6c4475367b4b66b272b7b510b671c4688d64a683ca2247dc45b130cb01bee95f",
+ "captured_at": "2026-12-28T19:52:15Z",
+ "custodian": "GRA Maintainer Council",
+ "authentication": "PUBLIC_CAPTURE_UNAUTHENTICATED"
+}

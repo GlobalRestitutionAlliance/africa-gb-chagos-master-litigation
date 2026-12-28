@@ -1,0 +1,8 @@
+# Skill registry — ACTIVE_SCAFFOLD entries only.
+campaign: africa-gb-chagos-master-litigation
+generated_at: 2026-12-28T19:52:15Z
+skills:
+  - id: "icj-ao-compliance-monitoring"
+    status: ACTIVE_SCAFFOLD
+  - id: "uk-na-kew-ordering-and-reading-room-protocol"
+    status: ACTIVE_SCAFFOLD

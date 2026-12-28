@@ -1,0 +1,49 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors.
+# Zero asserted content: every vector is PENDING_PRIMARY_SOURCE with a null
+# source hash. Vectors upgrade only via Phase F capture + Phase G citation
+# population under the NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT rule.
+campaign: africa-gb-chagos-master-litigation
+generated_at: 2026-12-28T19:52:15Z
+vectors:
+  - vector_id: CHG-VEC-0001
+    title: "1965 Lancaster House arrangement detaching the Archipelago as BIOT while reserving Diego Garcia for US use"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: CHG-VEC-0002
+    title: "1968-1973 forced expulsion of the entire Chagossian population"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: CHG-VEC-0003
+    title: "2019 International Court of Justice advisory opinion on the Chagos Archipelago (decolonization compliance)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: CHG-VEC-0004
+    title: "UK courts rulings on lawful expulsion vs. return (verify specific holdings)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: CHG-VEC-0005
+    title: "Continued exclusion from Diego Garcia and the outer islands (verify current policy)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: CHG-VEC-0006
+    title: "2025 announced UK-Mauritius sovereignty arrangement and its 2026 stall (USER_REPORTED_PENDING_VERIFICATION)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"

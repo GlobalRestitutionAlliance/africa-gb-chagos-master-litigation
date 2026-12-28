@@ -1,5 +1,7 @@
 source_id,portal_name,url,type,status,notes
-AFRICA-GB-CH-SRC-001,"UK National Archives (FCO decolonization files)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
-AFRICA-GB-CH-SRC-002,"ICJ Chagos advisory opinion records",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
-AFRICA-GB-CH-SRC-003,"Mauritian National Archives",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
-AFRICA-GB-CH-SRC-004,"US National Archives (Diego Garcia lease records)",,portal,PENDING_CAPTURE,Seed portal - verify URL and capture per Phase F
+CHG-SRC-001,ICJ — Legal Consequences of the Separation of the Chagos Archipelago from Mauritius in 1965 (Case No. 169),https://www.icj-cij.org/case/169,tribunal-case-page,CAPTURED_OK,CHG-SRC-001_169.html sha256=de5d046f262ae7f6… PUBLIC_CAPTURE_UNAUTHENTICATED
+CHG-SRC-002,UK NA — FCO 141 Migrated Archives (incl. BIOT),https://discovery.nationalarchives.gov.uk/details/r/C12269323,archive-catalogue,CAPTURE_FAILED,HTTP 202; browser-relay retry queue (Phase F policy)
+CHG-SRC-003,UK NA — FCO 14/158 British Indian Ocean Territories 1967-1968,https://discovery.nationalarchives.gov.uk/details/r/C6028859,archive-catalogue,CAPTURE_FAILED,HTTP 202; browser-relay retry queue (Phase F policy)
+CHG-SRC-004,UK NA — FCO 4 BIOT Government Gazettes 1965-1990,https://discovery.nationalarchives.gov.uk/details/r/C7243,archive-catalogue,CAPTURE_FAILED,HTTP 202; browser-relay retry queue (Phase F policy)
+CHG-SRC-005,UK NA — OD 26/283 Resettlement of Chagos population 1970-1972 (off-site),https://discovery.nationalarchives.gov.uk/details/r/C10922229,archive-catalogue,CAPTURE_FAILED,HTTP 202; browser-relay retry queue (Phase F policy)
+CHG-SRC-006,"GOV.UK — First batch of colonial administration files (BIOT released in entirety, 2012)",https://www.gov.uk/government/news/first-batch-of-colonial-administration-files-now-available-at-the-national-archives,government-notice,CAPTURED_OK,CHG-SRC-006_first-batch-of-colonial-administration-files-now-available-a.html sha256=6c4475367b4b66b2… PUBLIC_CAPTURE_UNAUTHENTICATED
